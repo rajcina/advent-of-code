@@ -6,7 +6,7 @@ My solutions for the 12 days of [advent of code](adventofcode.com), i might not 
 
 The task was to find the three most frequently occuring numbers and multiply them together. I used vectors and nested cycles
 
-```
+```c++
     for (int i = 0; i < ids.size(); i++) {
         bool found = false;
 
